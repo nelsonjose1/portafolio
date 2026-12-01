@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NELSON.OS — Portafolio de Nelson Godínez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div id="boot" title="Clic para saltar">
+  <div id="bootlog"></div><span class="cursor"></span>
+  <div class="skip">[ clic o tecla para continuar ]</div>
+</div>
+
+<div id="desktop">
+  <div id="wall" aria-hidden="true">
+    <!-- volcanes de Guatemala, silueta pixelada -->
+    <svg class="volcan" viewBox="0 0 320 30" preserveAspectRatio="none" shape-rendering="crispEdges">
+      <path d="M0 30 V24 H20 V22 H30 V20 H40 V18 H48 V15 H54 V12 H58 V9 H62 V7 H66 V9 H70 V12 H76 V15 H82 V18 H90 V20 H100 V22 H112 V20 H122 V17 H130 V13 H136 V10 H140 V8 H146 V10 H150 V13 H156 V17 H166 V20 H180 V22 H200 V19 H210 V16 H218 V12 H224 V9 H228 V6 H232 V4 H238 V6 H242 V9 H248 V12 H256 V16 H266 V19 H280 V22 H300 V24 H320 V30 Z" fill="#053c39"/>
+      <rect x="233" y="1" width="3" height="2" fill="#cfd8d7" opacity=".7"/><rect x="236" y="0" width="4" height="2" fill="#cfd8d7" opacity=".5"/>
+    </svg>
+    <!-- estrellitas -->
+    <svg class="d twinkle" style="left:38%;top:9%" width="18" height="18" viewBox="0 0 5 5" shape-rendering="crispEdges"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" fill="#fff"/></svg>
+    <svg class="d twinkle" style="left:62%;top:30%;animation-delay:1s" width="14" height="14" viewBox="0 0 5 5" shape-rendering="crispEdges"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" fill="#ffe600"/></svg>
+    <svg class="d twinkle hide-m" style="left:84%;top:46%;animation-delay:.5s" width="16" height="16" viewBox="0 0 5 5" shape-rendering="crispEdges"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" fill="#ff2fa8"/></svg>
+
+    <!-- disco de vinilo -->
+    <div class="d hide-m" style="right:7%;top:14%">
+      <svg class="spin" width="120" height="120" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="19" fill="#111"/>
+        <circle cx="20" cy="20" r="15" fill="none" stroke="#2a2a2a" stroke-width=".6"/>
+        <circle cx="20" cy="20" r="12" fill="none" stroke="#2a2a2a" stroke-width=".6"/>
+        <circle cx="20" cy="20" r="7" fill="#ff2fa8"/>
+        <rect x="16" y="17" width="8" height="1.2" fill="#fff" opacity=".8"/>
+        <circle cx="20" cy="20" r="1.2" fill="#0b7d78"/>
+        <path d="M8 10 A15 15 0 0 1 14 6" stroke="#fff" stroke-width=".8" opacity=".35" fill="none"/>
+      </svg>
+    </div>
+
+    <!-- cassette -->
+    <div class="d float hide-m" style="--r:-8deg;left:44%;top:56%;transform:rotate(-8deg)">
+      <svg width="150" height="96" viewBox="0 0 50 32" shape-rendering="crispEdges">
+        <rect x="0" y="0" width="50" height="32" fill="#1b1b1b"/>
+        <rect x="3" y="3" width="44" height="17" fill="#ffe600"/>
+        <rect x="5" y="5" width="40" height="2" fill="#ff2fa8"/>
+        <text x="25" y="13" text-anchor="middle" font-family="monospace" font-size="4.2" fill="#000">ROCK · LADO A</text>
+        <rect x="12" y="14" width="26" height="5" fill="#1b1b1b"/>
+        <circle cx="17" cy="16.5" r="2" fill="#fff"/><circle cx="33" cy="16.5" r="2" fill="#fff"/>
+        <rect x="10" y="24" width="30" height="8" fill="#3a3a3a"/>
+        <rect x="14" y="27" width="2" height="2" fill="#000"/><rect x="34" y="27" width="2" height="2" fill="#000"/>
+      </svg>
+    </div>
+
+    <!-- guitarra eléctrica pixel -->
+    <div class="d hide-m" style="left:30%;top:12%;transform:rotate(18deg)">
+      <svg width="70" height="170" viewBox="0 0 14 34" shape-rendering="crispEdges">
+        <rect x="6" y="0" width="3" height="3" fill="#1b1b1b"/>
+        <rect x="5" y="1" width="1" height="1" fill="#c3c3c3"/><rect x="9" y="1" width="1" height="1" fill="#c3c3c3"/>
+        <rect x="6.5" y="3" width="2" height="15" fill="#8a5a2b"/>
+        <rect x="6.5" y="6" width="2" height=".4" fill="#ddd"/><rect x="6.5" y="9" width="2" height=".4" fill="#ddd"/><rect x="6.5" y="12" width="2" height=".4" fill="#ddd"/><rect x="6.5" y="15" width="2" height=".4" fill="#ddd"/>
+        <path d="M4 18h7v2h2v6h-1v3h-2v2H5v-2H3v-3H2v-6h2z" fill="#e8292e"/>
+        <rect x="5" y="22" width="5" height="1" fill="#fff"/><rect x="5" y="25" width="5" height="1" fill="#fff"/>
+        <rect x="6" y="28" width="3" height="1" fill="#1b1b1b"/>
+        <rect x="7.3" y="3" width=".4" height="25" fill="#e0e0e0" opacity=".8"/>
+      </svg>
+    </div>
+
+    <!-- sticker de terminal -->
+    <div class="d termst float" style="--r:3deg;left:130px;bottom:150px;transform:rotate(3deg)">root@nelson:~# <span class="w">sudo ./aprender</span><span class="blinkt">█</span></div>
+
+    <!-- candado -->
+    <div class="d float hide-m" style="--r:-6deg;right:24%;top:62%;transform:rotate(-6deg);animation-delay:1.2s">
+      <svg width="64" height="76" viewBox="0 0 16 19" shape-rendering="crispEdges">
+        <path d="M4 8V5h1V3h1V2h4v1h1v2h1v3h-2V5H9V4H7v1H6v3z" fill="#c3c3c3"/>
+        <rect x="2" y="8" width="12" height="10" fill="#ffd84a"/><rect x="2" y="8" width="12" height="1" fill="#fff3a8"/>
+        <rect x="7" y="11" width="2" height="2" fill="#000"/><rect x="7.5" y="13" width="1" height="2" fill="#000"/>
+      </svg>
+    </div>
+
+    <!-- sticker QA -->
+    <div class="d bugst hide-m" style="right:30%;top:8%;transform:rotate(-4deg)">
+      <svg width="30" height="30" viewBox="0 0 12 12" shape-rendering="crispEdges">
+        <rect x="4" y="2" width="4" height="2" fill="#000"/><rect x="3" y="4" width="6" height="6" fill="#0a9a3a"/>
+        <rect x="1" y="5" width="2" height="1" fill="#000"/><rect x="9" y="5" width="2" height="1" fill="#000"/>
+        <rect x="1" y="8" width="2" height="1" fill="#000"/><rect x="9" y="8" width="2" height="1" fill="#000"/>
+        <path d="M1 1L11 11M11 1L1 11" stroke="#e8292e" stroke-width="1.4"/>
+      </svg>
+      <span>0 BUGS<br>EN PRODUCCIÓN*</span>
+    </div>
+
+    <!-- taza de café -->
+    <div class="d hide-m" style="left:56%;top:20%">
+      <svg width="54" height="60" viewBox="0 0 12 13" shape-rendering="crispEdges">
+        <rect x="3" y="0" width="1" height="2" fill="#fff" class="twinkle"/><rect x="6" y="1" width="1" height="2" fill="#fff" class="twinkle" style="animation-delay:.6s"/>
+        <rect x="1" y="4" width="8" height="8" fill="#fff"/><rect x="9" y="6" width="2" height="1" fill="#fff"/><rect x="10" y="7" width="1" height="2" fill="#fff"/><rect x="9" y="9" width="2" height="1" fill="#fff"/>
+        <rect x="1" y="4" width="8" height="1" fill="#6b3d1f"/><rect x="3" y="7" width="4" height="2" fill="#ff2fa8"/>
+      </svg>
+    </div>
+  </div>
+  <div class="icons" id="icons"></div>
+  <div class="sticker">EN CONSTRUCCIÓN<span class="stripes"></span></div>
+  <div class="wordmark">
+    <div class="big">NELSON<br>GODÍNEZ</div>
+    <div class="sub">&gt; QA · ciberseguridad · datos_</div>
+  </div>
+</div>
+
+<!-- ============ WINDOWS ============ -->
+
+<div class="win" id="w-about" data-title="leeme.txt — Bloc de notas" data-icon="txt" style="left:130px;top:40px;width:560px">
+  <div class="bar"><span class="t"></span><button data-act="min">_</button><button data-act="max">□</button><button data-act="close">×</button></div>
+  <div class="menu"><span><u>A</u>rchivo</span><span><u>E</u>dición</span><span><u>B</u>uscar</span><span><u>A</u>yuda</span></div>
+  <div class="body">
+    <div class="marq"><span>*** BIENVENIDO A MI PORTAFOLIO *** ESTUDIANTE DE INGENIERÍA EN SISTEMAS *** BUSCANDO MI PRIMERA OPORTUNIDAD EN QA / CIBERSEGURIDAD / DATOS *** GRACIAS POR VISITAR ***</span></div>
+    <svg class="avatar" width="96" height="96" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-label="avatar pixelado">
+      <rect width="16" height="16" fill="#3a6fd8"/>
+      <rect x="4" y="2" width="8" height="3" fill="#1b1b1b"/><rect x="3" y="3" width="1" height="4" fill="#1b1b1b"/><rect x="12" y="3" width="1" height="4" fill="#1b1b1b"/>
+      <rect x="4" y="5" width="8" height="6" fill="#d9a07a"/>
+      <rect x="5" y="7" width="2" height="1" fill="#000"/><rect x="9" y="7" width="2" height="1" fill="#000"/>
+      <rect x="4" y="6" width="4" height="1" fill="#000" opacity=".6"/><rect x="8" y="6" width="4" height="1" fill="#000" opacity=".6"/>
+      <rect x="7" y="9" width="2" height="1" fill="#8a4b3a"/>
+      <rect x="3" y="11" width="10" height="5" fill="#0a0a0a"/><rect x="7" y="11" width="2" height="3" fill="#ff2fa8"/>
+    </svg>
+    <h1>Hola, soy Nelson.</h1>
+    <p>Estudiante de último año de <b>Ingeniería en Sistemas</b> en la Universidad Mariano Gálvez de Guatemala.</p>
+    <p>Construyo software (móvil, web y escritorio), diseño bases de datos y redes — pero lo que más me gusta es <b>romperlo a propósito</b>: probar, auditar y encontrar dónde falla antes de que llegue al usuario.</p>
+    <p>Me estoy enfocando en <span class="tag hot">QA</span><span class="tag hot">Automatización de pruebas</span><span class="tag hot">Ciberseguridad</span><span class="tag hot">Análisis de datos</span></p>
+    <hr class="dash">
+    <p>Abre <b>Proyectos</b> para ver lo que he hecho, o <b>contacto.exe</b> para hablar conmigo. <span class="blinkt">█</span></p>
+  </div>
+  <div class="status"><div>Ln 1, Col 1</div><div>UTF-8</div><div>Guatemala</div></div>
+</div>
+
+<div class="win" id="w-projects" data-title="C:\PROYECTOS" data-icon="folder" style="left:220px;top:90px;width:600px">
+  <div class="bar"><span class="t"></span><button data-act="min">_</button><button data-act="max">□</button><button data-act="close">×</button></div>
+  <div class="menu"><span><u>A</u>rchivo</span><span><u>V</u>er</span><span><u>I</u>r a</span></div>
+  <div class="body"><div class="explorer" id="explorer"></div></div>
+  <div class="status"><div id="projcount"></div><div>Doble clic = abrir</div></div>
+</div>
+
+<div class="win" id="w-proj" data-title="proyecto" data-icon="exe" style="left:300px;top:130px;width:520px">
+  <div class="bar"><span class="t"></span><button data-act="min">_</button><button data-act="max">□</button><button data-act="close">×</button></div>
+  <div class="body" id="projbody"></div>
+</div>
+
+<div class="win" id="w-img" data-title="Visor de imágenes" data-icon="exe" style="left:180px;top:30px;width:760px">
+  <div class="bar"><span class="t"></span><button data-act="min">_</button><button data-act="max">□</button><button data-act="close">×</button></div>
+  <div class="menu"><span><u>A</u>rchivo</span><span><u>V</u>er</span><span><u>A</u>yuda</span></div>
+  <div class="viewer"><img id="vimg" alt=""></div>
+  <div class="vtools"><button id="vprev">◀ Anterior</button><span id="vcap"></span><button id="vnext">Siguiente ▶</button></div>
+  <div class="status"><div id="vcount"></div><div>← → para navegar · Esc para cerrar</div></div>
+</div>
+
+<div class="win" id="w-certs" data-title="certificaciones.db" data-icon="cert" style="left:170px;top:60px;width:560px">
+  <div class="bar"><span class="t"></span><button data-act="min">_</button><button data-act="max">□</button><button data-act="close">×</button></div>
+  <div class="body" id="certbody"><h2>Certificaciones y cursos</h2></div>
+  <div class="status"><div id="certcount"></div><div>Cisco NetAcad · Codecademy</div></div>
+</div>
+
+<div class="win" id="w-skills" data-title="habilidades.sys — Monitor" data-icon="chip" style="left:260px;top:70px;width:500px">
+  <div class="bar"><span class="t"></span><button data-act="min">_</button><button data-act="max">□</button><button data-act="close">×</button></div>
+  <div class="body" id="skillbody"></div>
+  <div class="status"><div>Siempre aprendiendo</div><div>CPU: ☕</div></div>
+</div>
+
+<div class="win" id="w-contact" data-title="contacto.exe" data-icon="mail" style="left:360px;top:110px;width:470px">
+  <div class="bar"><span class="t"></span><button data-act="min">_</button><button data-act="close">×</button></div>
+  <div class="body dark">
+    <div class="term"><span class="p">C:\&gt;</span> contacto.exe
+Conectando... <span style="color:#b6ff3b">OK</span>
+
+¿Tienes una pasantía, un puesto junior
+o un proyecto donde pueda ayudar?
+Escríbeme:</div>
+    <a class="ascii" href="mailto:nelsongodinez10m@gmail.com">╔═══════════════════════════════════════╗
+║  CORREO: nelsongodinez10m@gmail.com   ║
+╚═══════════════════════════════════════╝</a>
+    <a class="ascii" href="http://www.linkedin.com/in/nelson-jose-godinez-mendez-32bab7409" target="_blank" rel="noopener">╔═══════════════════════════════════════╗
+║  VER MI LINKEDIN                      ║
+╚═══════════════════════════════════════╝</a>
+    <a class="ascii" href="https://github.com/nelsonjose1" target="_blank" rel="noopener">╔═══════════════════════════════════════╗
+║  VER MI GITHUB                        ║
+╚═══════════════════════════════════════╝</a>
+    <button class="ascii" id="copymail">╔═══════════════════════════════════════╗
+║  COPIAR CORREO                        ║
+╚═══════════════════════════════════════╝</button>
+    <div class="term" id="copymsg" style="min-height:24px"></div>
+  </div>
+</div>
+
+<div class="win" id="w-trash" data-title="Papelera de reciclaje" data-icon="trash" style="left:330px;top:160px;width:380px">
+  <div class="bar"><span class="t"></span><button data-act="close">×</button></div>
+  <div class="body">
+    <p>📄 <s>miedo_a_la_primera_entrevista.tmp</s></p>
+    <p>📄 <s>bug_que_nadie_reportó.log</s></p>
+    <p>📄 <s>codigo_sin_pruebas.cs</s></p>
+    <hr class="dash">
+    <p style="color:#555">3 objetos. Todos eliminados con gusto.</p>
+  </div>
+</div>
+
+<!-- ============ TASKBAR ============ -->
+<div id="startmenu">
+  <div class="side">NELSON.OS 26</div>
+  <ul id="startlist"></ul>
+</div>
+<div id="taskbar">
+  <button class="tbtn" id="start"><svg viewBox="0 0 8 8" shape-rendering="crispEdges"><rect x="0" y="0" width="3" height="3" fill="#ff2fa8"/><rect x="4" y="0" width="3" height="3" fill="#b6ff3b"/><rect x="0" y="4" width="3" height="3" fill="#3a6fd8"/><rect x="4" y="4" width="3" height="3" fill="#ffe600"/></svg>Inicio</button>
+  <div id="tasks"></div>
+  <div id="tray"><span title="Volumen">🔊</span><span class="date" id="date"></span><span id="clock"></span></div>
+</div>
+
+<div id="saver"><canvas id="sv"></canvas></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
